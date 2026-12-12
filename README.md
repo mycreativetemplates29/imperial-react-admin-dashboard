@@ -70,7 +70,7 @@ Chrome, Firefox, Safari and Edge.
 
 ## Licence
 
-This repository holds the README and screenshots. The template itself is a free download from the product page, under the MyCreativeTemplates licence: https://mycreativetemplates.com/license-agreement/ (see [LICENSE.md](LICENSE.md)). It is not open source.
+The template files are in this repository's [Releases](https://github.com/mycreativetemplates29/imperial-react-admin-dashboard/releases/latest) as a zip, and are also a free download from the product page. They are free to use under the MyCreativeTemplates licence: https://mycreativetemplates.com/license-agreement/ (see [LICENSE.md](LICENSE.md)). It is not open source.
 
 ## More templates
 
